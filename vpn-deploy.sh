@@ -12,9 +12,15 @@ echo -e "\033[1;31m 2. Если скрипт просит перезагрузк
 echo -e "\033[1;31m    (If the script asks for a reboot, ALWAYS answer 'N'.)              \033[0m"
 echo -e "\033[1;31m 3. Внимательно читайте инструкции после каждого шага.                \033[0m"
 echo -e "\033[1;31m    (Carefully read the instructions after each step.)                \033[0m"
+echo -e "\033[1;31m 4. Первый запуск (под root):                                         \033[0m"
+echo -e "\033[1;31m    (First run as root):                                              \033[0m"
+echo -e "\033[1;32m    curl -sL https://raw.githubusercontent.com/Saymoore/vpn-deploy/main/vpn-deploy.sh -o /tmp/d.sh && bash /tmp/d.sh\033[0m"
+echo -e "\033[1;31m 5. Повторный запуск (если уже под пользователем, после ребута):       \033[0m"
+echo -e "\033[1;31m    (Re-run if already as user, after reboot):                        \033[0m"
+echo -e "\033[1;32m    sudo bash -c 'curl -sL https://raw.githubusercontent.com/Saymoore/vpn-deploy/main/vpn-deploy.sh -o /tmp/d.sh && bash /tmp/d.sh'\033[0m"
 echo -e "\033[1;31m======================================================================\033[0m"
 echo ""
-sleep 3
+sleep 5
 
 # ================= ПРОВЕРКА ROOT =================
 if [ "$EUID" -ne 0 ]; then
